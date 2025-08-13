@@ -38,7 +38,7 @@ public class mic1_kumar_k {
                 for(int j : list.get(node)){
                     if(!rem[j]){
                         indegree[j]--;
-                        if(indegree[j] <= 1 && !rem[j]){
+                        if(indegree[j] <= 1){
                             queue.add(j);
                             rem[j] = true;
                         }
